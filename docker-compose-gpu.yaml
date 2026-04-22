@@ -1,0 +1,16 @@
+services:
+  areeyakhaowaiyakul:
+    build:
+      context: .
+      dockerfile: Dockerfile-gpu
+    image: areeyakhaowaiyakul
+    runtime: nvidia
+    environment:
+      - NVIDIA_VISIBLE_DEVICES=all 
+    volumes:
+      - "./src/:/opt/project/src"
+      - "./dataset/:/opt/project/dataset"
+      - "./tmp/:/opt/project/tmp"
+    shm_size: "8gb"
+    tty: true
+    

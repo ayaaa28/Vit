@@ -1,0 +1,12 @@
+{
+  "accuracy": 0.97,
+  "precision_weighted": 0.9707532051282053,
+  "recall_weighted": 0.97,
+  "f1_weighted": 0.9699879951980793,
+  "tta": true,
+  "ensemble_size": 2,
+  "weights": [
+    "/opt/project/tmp/vit_model1.pth",
+    "/opt/project/tmp/accuracy_tune_v2/vit_model1.pth"
+  ]
+}

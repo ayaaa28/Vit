@@ -1,0 +1,1002 @@
+[
+  {
+    "file": "/opt/project/dataset/test/not_pizza/1005746.jpg",
+    "true_label": "not_pizza",
+    "predicted_label": "not_pizza"
+  },
+  {
+    "file": "/opt/project/dataset/test/not_pizza/1009225.jpg",
+    "true_label": "not_pizza",
+    "predicted_label": "not_pizza"
+  },
+  {
+    "file": "/opt/project/dataset/test/not_pizza/1012312.jpg",
+    "true_label": "not_pizza",
+    "predicted_label": "not_pizza"
+  },
+  {
+    "file": "/opt/project/dataset/test/not_pizza/1018802.jpg",
+    "true_label": "not_pizza",
+    "predicted_label": "not_pizza"
+  },
+  {
+    "file": "/opt/project/dataset/test/not_pizza/1020735.jpg",
+    "true_label": "not_pizza",
+    "predicted_label": "not_pizza"
+  },
+  {
+    "file": "/opt/project/dataset/test/not_pizza/1027142.jpg",
+    "true_label": "not_pizza",
+    "predicted_label": "not_pizza"
+  },
+  {
+    "file": "/opt/project/dataset/test/not_pizza/1043233.jpg",
+    "true_label": "not_pizza",
+    "predicted_label": "not_pizza"
+  },
+  {
+    "file": "/opt/project/dataset/test/not_pizza/1045400.jpg",
+    "true_label": "not_pizza",
+    "predicted_label": "not_pizza"
+  },
+  {
+    "file": "/opt/project/dataset/test/not_pizza/1050956.jpg",
+    "true_label": "not_pizza",
+    "predicted_label": "not_pizza"
+  },
+  {
+    "file": "/opt/project/dataset/test/not_pizza/1054362.jpg",
+    "true_label": "not_pizza",
+    "predicted_label": "not_pizza"
+  },
+  {
+    "file": "/opt/project/dataset/test/not_pizza/1062097.jpg",
+    "true_label": "not_pizza",
+    "predicted_label": "not_pizza"
+  },
+  {
+    "file": "/opt/project/dataset/test/not_pizza/1066151.jpg",
+    "true_label": "not_pizza",
+    "predicted_label": "not_pizza"
+  },
+  {
+    "file": "/opt/project/dataset/test/not_pizza/1070772.jpg",
+    "true_label": "not_pizza",
+    "predicted_label": "not_pizza"
+  },
+  {
+    "file": "/opt/project/dataset/test/not_pizza/1070867.jpg",
+    "true_label": "not_pizza",
+    "predicted_label": "not_pizza"
+  },
+  {
+    "file": "/opt/project/dataset/test/not_pizza/1081875.jpg",
+    "true_label": "not_pizza",
+    "predicted_label": "not_pizza"
+  },
+  {
+    "file": "/opt/project/dataset/test/not_pizza/1083749.jpg",
+    "true_label": "not_pizza",
+    "predicted_label": "not_pizza"
+  },
+  {
+    "file": "/opt/project/dataset/test/not_pizza/1088005.jpg",
+    "true_label": "not_pizza",
+    "predicted_label": "not_pizza"
+  },
+  {
+    "file": "/opt/project/dataset/test/not_pizza/1092114.jpg",
+    "true_label": "not_pizza",
+    "predicted_label": "not_pizza"
+  },
+  {
+    "file": "/opt/project/dataset/test/not_pizza/1093016.jpg",
+    "true_label": "not_pizza",
+    "predicted_label": "pizza"
+  },
+  {
+    "file": "/opt/project/dataset/test/not_pizza/1097049.jpg",
+    "true_label": "not_pizza",
+    "predicted_label": "not_pizza"
+  },
+  {
+    "file": "/opt/project/dataset/test/not_pizza/1097999.jpg",
+    "true_label": "not_pizza",
+    "predicted_label": "not_pizza"
+  },
+  {
+    "file": "/opt/project/dataset/test/not_pizza/1100403.jpg",
+    "true_label": "not_pizza",
+    "predicted_label": "not_pizza"
+  },
+  {
+    "file": "/opt/project/dataset/test/not_pizza/1103380.jpg",
+    "true_label": "not_pizza",
+    "predicted_label": "not_pizza"
+  },
+  {
+    "file": "/opt/project/dataset/test/not_pizza/1112272.jpg",
+    "true_label": "not_pizza",
+    "predicted_label": "not_pizza"
+  },
+  {
+    "file": "/opt/project/dataset/test/not_pizza/1114354.jpg",
+    "true_label": "not_pizza",
+    "predicted_label": "not_pizza"
+  },
+  {
+    "file": "/opt/project/dataset/test/not_pizza/1118613.jpg",
+    "true_label": "not_pizza",
+    "predicted_label": "not_pizza"
+  },
+  {
+    "file": "/opt/project/dataset/test/not_pizza/1121757.jpg",
+    "true_label": "not_pizza",
+    "predicted_label": "not_pizza"
+  },
+  {
+    "file": "/opt/project/dataset/test/not_pizza/1123352.jpg",
+    "true_label": "not_pizza",
+    "predicted_label": "not_pizza"
+  },
+  {
+    "file": "/opt/project/dataset/test/not_pizza/1125094.jpg",
+    "true_label": "not_pizza",
+    "predicted_label": "not_pizza"
+  },
+  {
+    "file": "/opt/project/dataset/test/not_pizza/1130533.jpg",
+    "true_label": "not_pizza",
+    "predicted_label": "not_pizza"
+  },
+  {
+    "file": "/opt/project/dataset/test/not_pizza/1138747.jpg",
+    "true_label": "not_pizza",
+    "predicted_label": "not_pizza"
+  },
+  {
+    "file": "/opt/project/dataset/test/not_pizza/1146828.jpg",
+    "true_label": "not_pizza",
+    "predicted_label": "not_pizza"
+  },
+  {
+    "file": "/opt/project/dataset/test/not_pizza/1147356.jpg",
+    "true_label": "not_pizza",
+    "predicted_label": "not_pizza"
+  },
+  {
+    "file": "/opt/project/dataset/test/not_pizza/1150857.jpg",
+    "true_label": "not_pizza",
+    "predicted_label": "not_pizza"
+  },
+  {
+    "file": "/opt/project/dataset/test/not_pizza/1155798.jpg",
+    "true_label": "not_pizza",
+    "predicted_label": "not_pizza"
+  },
+  {
+    "file": "/opt/project/dataset/test/not_pizza/1159401.jpg",
+    "true_label": "not_pizza",
+    "predicted_label": "not_pizza"
+  },
+  {
+    "file": "/opt/project/dataset/test/not_pizza/1162608.jpg",
+    "true_label": "not_pizza",
+    "predicted_label": "not_pizza"
+  },
+  {
+    "file": "/opt/project/dataset/test/not_pizza/1165123.jpg",
+    "true_label": "not_pizza",
+    "predicted_label": "not_pizza"
+  },
+  {
+    "file": "/opt/project/dataset/test/not_pizza/1168041.jpg",
+    "true_label": "not_pizza",
+    "predicted_label": "not_pizza"
+  },
+  {
+    "file": "/opt/project/dataset/test/not_pizza/1168154.jpg",
+    "true_label": "not_pizza",
+    "predicted_label": "not_pizza"
+  },
+  {
+    "file": "/opt/project/dataset/test/not_pizza/1170730.jpg",
+    "true_label": "not_pizza",
+    "predicted_label": "not_pizza"
+  },
+  {
+    "file": "/opt/project/dataset/test/not_pizza/1170905.jpg",
+    "true_label": "not_pizza",
+    "predicted_label": "not_pizza"
+  },
+  {
+    "file": "/opt/project/dataset/test/not_pizza/1172480.jpg",
+    "true_label": "not_pizza",
+    "predicted_label": "not_pizza"
+  },
+  {
+    "file": "/opt/project/dataset/test/not_pizza/1175395.jpg",
+    "true_label": "not_pizza",
+    "predicted_label": "not_pizza"
+  },
+  {
+    "file": "/opt/project/dataset/test/not_pizza/1180225.jpg",
+    "true_label": "not_pizza",
+    "predicted_label": "not_pizza"
+  },
+  {
+    "file": "/opt/project/dataset/test/not_pizza/1183445.jpg",
+    "true_label": "not_pizza",
+    "predicted_label": "not_pizza"
+  },
+  {
+    "file": "/opt/project/dataset/test/not_pizza/1185654.jpg",
+    "true_label": "not_pizza",
+    "predicted_label": "not_pizza"
+  },
+  {
+    "file": "/opt/project/dataset/test/not_pizza/1189793.jpg",
+    "true_label": "not_pizza",
+    "predicted_label": "not_pizza"
+  },
+  {
+    "file": "/opt/project/dataset/test/not_pizza/1205412.jpg",
+    "true_label": "not_pizza",
+    "predicted_label": "not_pizza"
+  },
+  {
+    "file": "/opt/project/dataset/test/not_pizza/1217672.jpg",
+    "true_label": "not_pizza",
+    "predicted_label": "not_pizza"
+  },
+  {
+    "file": "/opt/project/dataset/test/not_pizza/1220269.jpg",
+    "true_label": "not_pizza",
+    "predicted_label": "not_pizza"
+  },
+  {
+    "file": "/opt/project/dataset/test/not_pizza/1221380.jpg",
+    "true_label": "not_pizza",
+    "predicted_label": "not_pizza"
+  },
+  {
+    "file": "/opt/project/dataset/test/not_pizza/1225708.jpg",
+    "true_label": "not_pizza",
+    "predicted_label": "not_pizza"
+  },
+  {
+    "file": "/opt/project/dataset/test/not_pizza/1226137.jpg",
+    "true_label": "not_pizza",
+    "predicted_label": "not_pizza"
+  },
+  {
+    "file": "/opt/project/dataset/test/not_pizza/1227349.jpg",
+    "true_label": "not_pizza",
+    "predicted_label": "not_pizza"
+  },
+  {
+    "file": "/opt/project/dataset/test/not_pizza/1227358.jpg",
+    "true_label": "not_pizza",
+    "predicted_label": "not_pizza"
+  },
+  {
+    "file": "/opt/project/dataset/test/not_pizza/1228631.jpg",
+    "true_label": "not_pizza",
+    "predicted_label": "not_pizza"
+  },
+  {
+    "file": "/opt/project/dataset/test/not_pizza/1230414.jpg",
+    "true_label": "not_pizza",
+    "predicted_label": "not_pizza"
+  },
+  {
+    "file": "/opt/project/dataset/test/not_pizza/1244695.jpg",
+    "true_label": "not_pizza",
+    "predicted_label": "not_pizza"
+  },
+  {
+    "file": "/opt/project/dataset/test/not_pizza/1247622.jpg",
+    "true_label": "not_pizza",
+    "predicted_label": "not_pizza"
+  },
+  {
+    "file": "/opt/project/dataset/test/not_pizza/1248568.jpg",
+    "true_label": "not_pizza",
+    "predicted_label": "not_pizza"
+  },
+  {
+    "file": "/opt/project/dataset/test/not_pizza/1250025.jpg",
+    "true_label": "not_pizza",
+    "predicted_label": "not_pizza"
+  },
+  {
+    "file": "/opt/project/dataset/test/not_pizza/1251235.jpg",
+    "true_label": "not_pizza",
+    "predicted_label": "not_pizza"
+  },
+  {
+    "file": "/opt/project/dataset/test/not_pizza/1252200.jpg",
+    "true_label": "not_pizza",
+    "predicted_label": "not_pizza"
+  },
+  {
+    "file": "/opt/project/dataset/test/not_pizza/1252840.jpg",
+    "true_label": "not_pizza",
+    "predicted_label": "not_pizza"
+  },
+  {
+    "file": "/opt/project/dataset/test/not_pizza/1259236.jpg",
+    "true_label": "not_pizza",
+    "predicted_label": "not_pizza"
+  },
+  {
+    "file": "/opt/project/dataset/test/not_pizza/1260663.jpg",
+    "true_label": "not_pizza",
+    "predicted_label": "not_pizza"
+  },
+  {
+    "file": "/opt/project/dataset/test/not_pizza/1284230.jpg",
+    "true_label": "not_pizza",
+    "predicted_label": "not_pizza"
+  },
+  {
+    "file": "/opt/project/dataset/test/not_pizza/1285111.jpg",
+    "true_label": "not_pizza",
+    "predicted_label": "not_pizza"
+  },
+  {
+    "file": "/opt/project/dataset/test/not_pizza/1307078.jpg",
+    "true_label": "not_pizza",
+    "predicted_label": "not_pizza"
+  },
+  {
+    "file": "/opt/project/dataset/test/not_pizza/1308206.jpg",
+    "true_label": "not_pizza",
+    "predicted_label": "not_pizza"
+  },
+  {
+    "file": "/opt/project/dataset/test/not_pizza/1309938.jpg",
+    "true_label": "not_pizza",
+    "predicted_label": "not_pizza"
+  },
+  {
+    "file": "/opt/project/dataset/test/not_pizza/1323906.jpg",
+    "true_label": "not_pizza",
+    "predicted_label": "not_pizza"
+  },
+  {
+    "file": "/opt/project/dataset/test/not_pizza/1330725.jpg",
+    "true_label": "not_pizza",
+    "predicted_label": "not_pizza"
+  },
+  {
+    "file": "/opt/project/dataset/test/not_pizza/1332214.jpg",
+    "true_label": "not_pizza",
+    "predicted_label": "not_pizza"
+  },
+  {
+    "file": "/opt/project/dataset/test/not_pizza/1333304.jpg",
+    "true_label": "not_pizza",
+    "predicted_label": "not_pizza"
+  },
+  {
+    "file": "/opt/project/dataset/test/not_pizza/1336726.jpg",
+    "true_label": "not_pizza",
+    "predicted_label": "not_pizza"
+  },
+  {
+    "file": "/opt/project/dataset/test/not_pizza/1340802.jpg",
+    "true_label": "not_pizza",
+    "predicted_label": "not_pizza"
+  },
+  {
+    "file": "/opt/project/dataset/test/not_pizza/1342158.jpg",
+    "true_label": "not_pizza",
+    "predicted_label": "not_pizza"
+  },
+  {
+    "file": "/opt/project/dataset/test/not_pizza/1345866.jpg",
+    "true_label": "not_pizza",
+    "predicted_label": "not_pizza"
+  },
+  {
+    "file": "/opt/project/dataset/test/not_pizza/1347978.jpg",
+    "true_label": "not_pizza",
+    "predicted_label": "not_pizza"
+  },
+  {
+    "file": "/opt/project/dataset/test/not_pizza/1349179.jpg",
+    "true_label": "not_pizza",
+    "predicted_label": "not_pizza"
+  },
+  {
+    "file": "/opt/project/dataset/test/not_pizza/1349536.jpg",
+    "true_label": "not_pizza",
+    "predicted_label": "not_pizza"
+  },
+  {
+    "file": "/opt/project/dataset/test/not_pizza/1352761.jpg",
+    "true_label": "not_pizza",
+    "predicted_label": "not_pizza"
+  },
+  {
+    "file": "/opt/project/dataset/test/not_pizza/1358862.jpg",
+    "true_label": "not_pizza",
+    "predicted_label": "not_pizza"
+  },
+  {
+    "file": "/opt/project/dataset/test/not_pizza/1380790.jpg",
+    "true_label": "not_pizza",
+    "predicted_label": "not_pizza"
+  },
+  {
+    "file": "/opt/project/dataset/test/not_pizza/1384460.jpg",
+    "true_label": "not_pizza",
+    "predicted_label": "not_pizza"
+  },
+  {
+    "file": "/opt/project/dataset/test/not_pizza/1397590.jpg",
+    "true_label": "not_pizza",
+    "predicted_label": "not_pizza"
+  },
+  {
+    "file": "/opt/project/dataset/test/not_pizza/1400797.jpg",
+    "true_label": "not_pizza",
+    "predicted_label": "not_pizza"
+  },
+  {
+    "file": "/opt/project/dataset/test/not_pizza/1403005.jpg",
+    "true_label": "not_pizza",
+    "predicted_label": "not_pizza"
+  },
+  {
+    "file": "/opt/project/dataset/test/not_pizza/1404351.jpg",
+    "true_label": "not_pizza",
+    "predicted_label": "not_pizza"
+  },
+  {
+    "file": "/opt/project/dataset/test/not_pizza/1407108.jpg",
+    "true_label": "not_pizza",
+    "predicted_label": "not_pizza"
+  },
+  {
+    "file": "/opt/project/dataset/test/not_pizza/1407626.jpg",
+    "true_label": "not_pizza",
+    "predicted_label": "not_pizza"
+  },
+  {
+    "file": "/opt/project/dataset/test/not_pizza/1411508.jpg",
+    "true_label": "not_pizza",
+    "predicted_label": "not_pizza"
+  },
+  {
+    "file": "/opt/project/dataset/test/not_pizza/1411992.jpg",
+    "true_label": "not_pizza",
+    "predicted_label": "not_pizza"
+  },
+  {
+    "file": "/opt/project/dataset/test/not_pizza/1413113.jpg",
+    "true_label": "not_pizza",
+    "predicted_label": "not_pizza"
+  },
+  {
+    "file": "/opt/project/dataset/test/not_pizza/1418075.jpg",
+    "true_label": "not_pizza",
+    "predicted_label": "not_pizza"
+  },
+  {
+    "file": "/opt/project/dataset/test/not_pizza/1421712.jpg",
+    "true_label": "not_pizza",
+    "predicted_label": "not_pizza"
+  },
+  {
+    "file": "/opt/project/dataset/test/not_pizza/1428350.jpg",
+    "true_label": "not_pizza",
+    "predicted_label": "not_pizza"
+  },
+  {
+    "file": "/opt/project/dataset/test/not_pizza/1441291.jpg",
+    "true_label": "not_pizza",
+    "predicted_label": "not_pizza"
+  },
+  {
+    "file": "/opt/project/dataset/test/pizza/1001116.jpg",
+    "true_label": "pizza",
+    "predicted_label": "pizza"
+  },
+  {
+    "file": "/opt/project/dataset/test/pizza/1008104.jpg",
+    "true_label": "pizza",
+    "predicted_label": "pizza"
+  },
+  {
+    "file": "/opt/project/dataset/test/pizza/1008144.jpg",
+    "true_label": "pizza",
+    "predicted_label": "not_pizza"
+  },
+  {
+    "file": "/opt/project/dataset/test/pizza/1008844.jpg",
+    "true_label": "pizza",
+    "predicted_label": "pizza"
+  },
+  {
+    "file": "/opt/project/dataset/test/pizza/1008941.jpg",
+    "true_label": "pizza",
+    "predicted_label": "pizza"
+  },
+  {
+    "file": "/opt/project/dataset/test/pizza/1011404.jpg",
+    "true_label": "pizza",
+    "predicted_label": "pizza"
+  },
+  {
+    "file": "/opt/project/dataset/test/pizza/1026922.jpg",
+    "true_label": "pizza",
+    "predicted_label": "pizza"
+  },
+  {
+    "file": "/opt/project/dataset/test/pizza/1029698.jpg",
+    "true_label": "pizza",
+    "predicted_label": "pizza"
+  },
+  {
+    "file": "/opt/project/dataset/test/pizza/1032754.jpg",
+    "true_label": "pizza",
+    "predicted_label": "pizza"
+  },
+  {
+    "file": "/opt/project/dataset/test/pizza/1033251.jpg",
+    "true_label": "pizza",
+    "predicted_label": "pizza"
+  },
+  {
+    "file": "/opt/project/dataset/test/pizza/1035854.jpg",
+    "true_label": "pizza",
+    "predicted_label": "not_pizza"
+  },
+  {
+    "file": "/opt/project/dataset/test/pizza/1038357.jpg",
+    "true_label": "pizza",
+    "predicted_label": "not_pizza"
+  },
+  {
+    "file": "/opt/project/dataset/test/pizza/1040878.jpg",
+    "true_label": "pizza",
+    "predicted_label": "pizza"
+  },
+  {
+    "file": "/opt/project/dataset/test/pizza/1044524.jpg",
+    "true_label": "pizza",
+    "predicted_label": "pizza"
+  },
+  {
+    "file": "/opt/project/dataset/test/pizza/1044789.jpg",
+    "true_label": "pizza",
+    "predicted_label": "pizza"
+  },
+  {
+    "file": "/opt/project/dataset/test/pizza/1048649.jpg",
+    "true_label": "pizza",
+    "predicted_label": "pizza"
+  },
+  {
+    "file": "/opt/project/dataset/test/pizza/1054420.jpg",
+    "true_label": "pizza",
+    "predicted_label": "pizza"
+  },
+  {
+    "file": "/opt/project/dataset/test/pizza/1055065.jpg",
+    "true_label": "pizza",
+    "predicted_label": "pizza"
+  },
+  {
+    "file": "/opt/project/dataset/test/pizza/1060407.jpg",
+    "true_label": "pizza",
+    "predicted_label": "pizza"
+  },
+  {
+    "file": "/opt/project/dataset/test/pizza/1065078.jpg",
+    "true_label": "pizza",
+    "predicted_label": "not_pizza"
+  },
+  {
+    "file": "/opt/project/dataset/test/pizza/1067986.jpg",
+    "true_label": "pizza",
+    "predicted_label": "pizza"
+  },
+  {
+    "file": "/opt/project/dataset/test/pizza/1069629.jpg",
+    "true_label": "pizza",
+    "predicted_label": "pizza"
+  },
+  {
+    "file": "/opt/project/dataset/test/pizza/1076699.jpg",
+    "true_label": "pizza",
+    "predicted_label": "pizza"
+  },
+  {
+    "file": "/opt/project/dataset/test/pizza/1083380.jpg",
+    "true_label": "pizza",
+    "predicted_label": "pizza"
+  },
+  {
+    "file": "/opt/project/dataset/test/pizza/1084888.jpg",
+    "true_label": "pizza",
+    "predicted_label": "pizza"
+  },
+  {
+    "file": "/opt/project/dataset/test/pizza/1088332.jpg",
+    "true_label": "pizza",
+    "predicted_label": "pizza"
+  },
+  {
+    "file": "/opt/project/dataset/test/pizza/1089334.jpg",
+    "true_label": "pizza",
+    "predicted_label": "pizza"
+  },
+  {
+    "file": "/opt/project/dataset/test/pizza/1097980.jpg",
+    "true_label": "pizza",
+    "predicted_label": "pizza"
+  },
+  {
+    "file": "/opt/project/dataset/test/pizza/1098197.jpg",
+    "true_label": "pizza",
+    "predicted_label": "pizza"
+  },
+  {
+    "file": "/opt/project/dataset/test/pizza/1105700.jpg",
+    "true_label": "pizza",
+    "predicted_label": "pizza"
+  },
+  {
+    "file": "/opt/project/dataset/test/pizza/1106738.jpg",
+    "true_label": "pizza",
+    "predicted_label": "pizza"
+  },
+  {
+    "file": "/opt/project/dataset/test/pizza/1107714.jpg",
+    "true_label": "pizza",
+    "predicted_label": "pizza"
+  },
+  {
+    "file": "/opt/project/dataset/test/pizza/1110966.jpg",
+    "true_label": "pizza",
+    "predicted_label": "pizza"
+  },
+  {
+    "file": "/opt/project/dataset/test/pizza/1119571.jpg",
+    "true_label": "pizza",
+    "predicted_label": "pizza"
+  },
+  {
+    "file": "/opt/project/dataset/test/pizza/1123386.jpg",
+    "true_label": "pizza",
+    "predicted_label": "pizza"
+  },
+  {
+    "file": "/opt/project/dataset/test/pizza/1137400.jpg",
+    "true_label": "pizza",
+    "predicted_label": "pizza"
+  },
+  {
+    "file": "/opt/project/dataset/test/pizza/1138936.jpg",
+    "true_label": "pizza",
+    "predicted_label": "pizza"
+  },
+  {
+    "file": "/opt/project/dataset/test/pizza/1143057.jpg",
+    "true_label": "pizza",
+    "predicted_label": "pizza"
+  },
+  {
+    "file": "/opt/project/dataset/test/pizza/1152100.jpg",
+    "true_label": "pizza",
+    "predicted_label": "pizza"
+  },
+  {
+    "file": "/opt/project/dataset/test/pizza/1157438.jpg",
+    "true_label": "pizza",
+    "predicted_label": "pizza"
+  },
+  {
+    "file": "/opt/project/dataset/test/pizza/1159797.jpg",
+    "true_label": "pizza",
+    "predicted_label": "pizza"
+  },
+  {
+    "file": "/opt/project/dataset/test/pizza/1165451.jpg",
+    "true_label": "pizza",
+    "predicted_label": "pizza"
+  },
+  {
+    "file": "/opt/project/dataset/test/pizza/1173913.jpg",
+    "true_label": "pizza",
+    "predicted_label": "pizza"
+  },
+  {
+    "file": "/opt/project/dataset/test/pizza/1179703.jpg",
+    "true_label": "pizza",
+    "predicted_label": "pizza"
+  },
+  {
+    "file": "/opt/project/dataset/test/pizza/1180001.jpg",
+    "true_label": "pizza",
+    "predicted_label": "pizza"
+  },
+  {
+    "file": "/opt/project/dataset/test/pizza/1180273.jpg",
+    "true_label": "pizza",
+    "predicted_label": "pizza"
+  },
+  {
+    "file": "/opt/project/dataset/test/pizza/1183278.jpg",
+    "true_label": "pizza",
+    "predicted_label": "pizza"
+  },
+  {
+    "file": "/opt/project/dataset/test/pizza/1183595.jpg",
+    "true_label": "pizza",
+    "predicted_label": "pizza"
+  },
+  {
+    "file": "/opt/project/dataset/test/pizza/1202689.jpg",
+    "true_label": "pizza",
+    "predicted_label": "pizza"
+  },
+  {
+    "file": "/opt/project/dataset/test/pizza/1202925.jpg",
+    "true_label": "pizza",
+    "predicted_label": "pizza"
+  },
+  {
+    "file": "/opt/project/dataset/test/pizza/1205154.jpg",
+    "true_label": "pizza",
+    "predicted_label": "pizza"
+  },
+  {
+    "file": "/opt/project/dataset/test/pizza/1207213.jpg",
+    "true_label": "pizza",
+    "predicted_label": "pizza"
+  },
+  {
+    "file": "/opt/project/dataset/test/pizza/1209973.jpg",
+    "true_label": "pizza",
+    "predicted_label": "pizza"
+  },
+  {
+    "file": "/opt/project/dataset/test/pizza/1220156.jpg",
+    "true_label": "pizza",
+    "predicted_label": "pizza"
+  },
+  {
+    "file": "/opt/project/dataset/test/pizza/1223284.jpg",
+    "true_label": "pizza",
+    "predicted_label": "pizza"
+  },
+  {
+    "file": "/opt/project/dataset/test/pizza/1226346.jpg",
+    "true_label": "pizza",
+    "predicted_label": "pizza"
+  },
+  {
+    "file": "/opt/project/dataset/test/pizza/1228171.jpg",
+    "true_label": "pizza",
+    "predicted_label": "pizza"
+  },
+  {
+    "file": "/opt/project/dataset/test/pizza/1234172.jpg",
+    "true_label": "pizza",
+    "predicted_label": "not_pizza"
+  },
+  {
+    "file": "/opt/project/dataset/test/pizza/1243215.jpg",
+    "true_label": "pizza",
+    "predicted_label": "pizza"
+  },
+  {
+    "file": "/opt/project/dataset/test/pizza/1245628.jpg",
+    "true_label": "pizza",
+    "predicted_label": "pizza"
+  },
+  {
+    "file": "/opt/project/dataset/test/pizza/1247645.jpg",
+    "true_label": "pizza",
+    "predicted_label": "pizza"
+  },
+  {
+    "file": "/opt/project/dataset/test/pizza/1248346.jpg",
+    "true_label": "pizza",
+    "predicted_label": "pizza"
+  },
+  {
+    "file": "/opt/project/dataset/test/pizza/1248478.jpg",
+    "true_label": "pizza",
+    "predicted_label": "pizza"
+  },
+  {
+    "file": "/opt/project/dataset/test/pizza/1260554.jpg",
+    "true_label": "pizza",
+    "predicted_label": "pizza"
+  },
+  {
+    "file": "/opt/project/dataset/test/pizza/1265335.jpg",
+    "true_label": "pizza",
+    "predicted_label": "pizza"
+  },
+  {
+    "file": "/opt/project/dataset/test/pizza/1267359.jpg",
+    "true_label": "pizza",
+    "predicted_label": "pizza"
+  },
+  {
+    "file": "/opt/project/dataset/test/pizza/1269960.jpg",
+    "true_label": "pizza",
+    "predicted_label": "pizza"
+  },
+  {
+    "file": "/opt/project/dataset/test/pizza/1270986.jpg",
+    "true_label": "pizza",
+    "predicted_label": "pizza"
+  },
+  {
+    "file": "/opt/project/dataset/test/pizza/1275885.jpg",
+    "true_label": "pizza",
+    "predicted_label": "pizza"
+  },
+  {
+    "file": "/opt/project/dataset/test/pizza/1280320.jpg",
+    "true_label": "pizza",
+    "predicted_label": "pizza"
+  },
+  {
+    "file": "/opt/project/dataset/test/pizza/1284978.jpg",
+    "true_label": "pizza",
+    "predicted_label": "pizza"
+  },
+  {
+    "file": "/opt/project/dataset/test/pizza/1285298.jpg",
+    "true_label": "pizza",
+    "predicted_label": "pizza"
+  },
+  {
+    "file": "/opt/project/dataset/test/pizza/1287004.jpg",
+    "true_label": "pizza",
+    "predicted_label": "pizza"
+  },
+  {
+    "file": "/opt/project/dataset/test/pizza/1289139.jpg",
+    "true_label": "pizza",
+    "predicted_label": "pizza"
+  },
+  {
+    "file": "/opt/project/dataset/test/pizza/1312761.jpg",
+    "true_label": "pizza",
+    "predicted_label": "pizza"
+  },
+  {
+    "file": "/opt/project/dataset/test/pizza/1315645.jpg",
+    "true_label": "pizza",
+    "predicted_label": "pizza"
+  },
+  {
+    "file": "/opt/project/dataset/test/pizza/1325918.jpg",
+    "true_label": "pizza",
+    "predicted_label": "pizza"
+  },
+  {
+    "file": "/opt/project/dataset/test/pizza/1326065.jpg",
+    "true_label": "pizza",
+    "predicted_label": "pizza"
+  },
+  {
+    "file": "/opt/project/dataset/test/pizza/1327402.jpg",
+    "true_label": "pizza",
+    "predicted_label": "pizza"
+  },
+  {
+    "file": "/opt/project/dataset/test/pizza/1336882.jpg",
+    "true_label": "pizza",
+    "predicted_label": "pizza"
+  },
+  {
+    "file": "/opt/project/dataset/test/pizza/1342321.jpg",
+    "true_label": "pizza",
+    "predicted_label": "pizza"
+  },
+  {
+    "file": "/opt/project/dataset/test/pizza/1344966.jpg",
+    "true_label": "pizza",
+    "predicted_label": "pizza"
+  },
+  {
+    "file": "/opt/project/dataset/test/pizza/1351146.jpg",
+    "true_label": "pizza",
+    "predicted_label": "pizza"
+  },
+  {
+    "file": "/opt/project/dataset/test/pizza/1351631.jpg",
+    "true_label": "pizza",
+    "predicted_label": "pizza"
+  },
+  {
+    "file": "/opt/project/dataset/test/pizza/1370319.jpg",
+    "true_label": "pizza",
+    "predicted_label": "pizza"
+  },
+  {
+    "file": "/opt/project/dataset/test/pizza/1380247.jpg",
+    "true_label": "pizza",
+    "predicted_label": "pizza"
+  },
+  {
+    "file": "/opt/project/dataset/test/pizza/1383291.jpg",
+    "true_label": "pizza",
+    "predicted_label": "pizza"
+  },
+  {
+    "file": "/opt/project/dataset/test/pizza/1384464.jpg",
+    "true_label": "pizza",
+    "predicted_label": "pizza"
+  },
+  {
+    "file": "/opt/project/dataset/test/pizza/1390308.jpg",
+    "true_label": "pizza",
+    "predicted_label": "pizza"
+  },
+  {
+    "file": "/opt/project/dataset/test/pizza/1398213.jpg",
+    "true_label": "pizza",
+    "predicted_label": "pizza"
+  },
+  {
+    "file": "/opt/project/dataset/test/pizza/1399531.jpg",
+    "true_label": "pizza",
+    "predicted_label": "pizza"
+  },
+  {
+    "file": "/opt/project/dataset/test/pizza/1403878.jpg",
+    "true_label": "pizza",
+    "predicted_label": "pizza"
+  },
+  {
+    "file": "/opt/project/dataset/test/pizza/1407753.jpg",
+    "true_label": "pizza",
+    "predicted_label": "pizza"
+  },
+  {
+    "file": "/opt/project/dataset/test/pizza/1412011.jpg",
+    "true_label": "pizza",
+    "predicted_label": "pizza"
+  },
+  {
+    "file": "/opt/project/dataset/test/pizza/1412034.jpg",
+    "true_label": "pizza",
+    "predicted_label": "pizza"
+  },
+  {
+    "file": "/opt/project/dataset/test/pizza/1413289.jpg",
+    "true_label": "pizza",
+    "predicted_label": "pizza"
+  },
+  {
+    "file": "/opt/project/dataset/test/pizza/1423515.jpg",
+    "true_label": "pizza",
+    "predicted_label": "pizza"
+  },
+  {
+    "file": "/opt/project/dataset/test/pizza/1425089.jpg",
+    "true_label": "pizza",
+    "predicted_label": "pizza"
+  },
+  {
+    "file": "/opt/project/dataset/test/pizza/1426781.jpg",
+    "true_label": "pizza",
+    "predicted_label": "pizza"
+  },
+  {
+    "file": "/opt/project/dataset/test/pizza/1445608.jpg",
+    "true_label": "pizza",
+    "predicted_label": "pizza"
+  }
+]
